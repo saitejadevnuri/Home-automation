@@ -1,0 +1,88 @@
+/* Full Page */
+.login-page {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background Image */
+.bg-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(50%);
+  z-index: 0;
+}
+
+/* Login Card */
+.login-card {
+  position: relative;
+  width: 380px;
+  background: white;
+  padding: 40px 35px;
+  border-radius: 30px;
+  z-index: 2;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.login-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Inputs */
+.login-input {
+  width: 90%;
+  height: 48px;
+  border-radius: 12px;
+  border: 1px solid #00000060;
+  padding: 0 15px;
+  font-size: 15px;
+}
+
+/* Button */
+.login-btn {
+  background: linear-gradient(178deg, rgba(255,132,0,1), rgba(153,79,0,1));
+  border: none;
+  height: 50px;
+  border-radius: 12px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Bottom Text */
+.login-bottom-text {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: black;
+}
+
+.signup-link {
+  color: #ff8300;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.input-box{
+  width: 95%;
+}

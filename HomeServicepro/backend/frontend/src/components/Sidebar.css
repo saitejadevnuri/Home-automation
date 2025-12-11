@@ -1,0 +1,121 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  transition: all 0.25s ease;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: #111;
+  color: #fff;
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: width 0.25s ease;
+}
+
+.layout.collapsed .sidebar {
+  width: 80px;
+}
+
+/* PROFILE SECTION */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  background: #ff8300;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-name {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.role-badge {
+  background: #ff8300;
+  padding: 2px 8px;
+  font-size: 11px;
+  border-radius: 6px;
+  text-transform: capitalize;
+  margin-top: 3px;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu-item {
+  color: #eee;
+  padding: 10px 12px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+
+.menu-item:hover,
+.menu-item.active {
+  background: #222;
+  color: #fff;
+}
+
+.icon {
+  font-size: 18px;
+}
+
+/* FOOTER BUTTONS */
+.sidebar-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.toggle, .logout {
+  background: #222;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+
+.toggle:hover,
+.logout:hover {
+  background: #333;
+}
+
+.main {
+  flex: 1;
+  background: #f4f4f4;
+  padding: 25px;
+  overflow-y: auto;
+}
